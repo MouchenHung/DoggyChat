@@ -1,5 +1,10 @@
 # DoggyChat Changelog
 
+## 1.2.4 — 2026-11-27 17:21:50 +08:00
+
+- Rebuild the Linux standalone executable with Ubuntu 20.04's Python runtime
+  to avoid requiring GLIBC 2.35.
+
 ## 1.2.3 — 2026-11-27 16:19:41 +08:00
 
 - Include the local user's nickname when detecting received mentions, so the

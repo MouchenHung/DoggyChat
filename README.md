@@ -43,7 +43,9 @@ python3 -m doggychat
 ./dist/DoggyChat
 ```
 
-The standalone binary is for x86_64 Linux and requires glibc 2.27 or newer.
+The standalone binary is for x86_64 Linux and requires glibc 2.29 or newer.
+It is built using Ubuntu 20.04's Python runtime for compatibility with older
+Linux systems.
 
 **Windows source:**
 
